@@ -22,7 +22,7 @@ These notes describe the process to configure the latest ESP32 pump driver.
    python -m there push -r build /
    ```
 1. Plug each Grove I2C motor driver board into the M5Core one at a time and
-   execute the [initialize][function] to set the respective I2C address,
+   execute the [initialize function][initialize-function] to set the respective I2C address,
    default pin modes and states, and optionally a UUID field.
      - Note that the UUID field is slightly glitchy on the atmega8, where it
        seems, every other bite is written as zero. However, this should still
@@ -58,3 +58,4 @@ These notes describe the process to configure the latest ESP32 pump driver.
 [honeywell]: https://github.com/sci-bots/honeywell-ssc
 [grove-i2c-motor-init]: https://github.com/sci-bots/grove-i2c-motor-driver/blob/357523db1994326d9fa916fe6bf55c2b3b3dfe5a/micropython-src/grove_i2c_motor/__init__.py#L10-L42
 [1]: https://github.com/sci-bots/base-node/blob/14a7fab44a5551d93812b163ca9cc29db4087b3d/micropython-src/base_node/__init__.py#L102
+[initialize-function]: https://github.com/sci-bots/grove-i2c-motor-driver/blob/4f73a499c2299bc9e74796ef0b04913818b3e6fd/micropython-src/grove_i2c_motor/__init__.py#L10-L42
